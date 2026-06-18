@@ -1,0 +1,9 @@
+Metric,Our Value,Paper Target
+TC — Accuracy,0.9496,—
+TC — Precision,0.2678,—
+TC — Recall,0.5054,—
+TC — F1 Score,0.3501,≈ 0.59
+CC — Accuracy,0.7877,≈ 0.77
+CC — F1 Hard,0.7449,—
+CC — F1 Medium,0.8252,—
+CC — F1 Soft,0.7542,—
